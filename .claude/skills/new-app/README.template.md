@@ -12,16 +12,21 @@
 
 <p align="center">
   <a href="https://github.com/RDonnelly88/REPO/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/RDonnelly88/REPO/actions/workflows/ci.yml/badge.svg?branch=main" /></a>
-  <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-DARKCOLOUR?logo=nextdotjs&logoColor=white" />
-  <img alt="React 19" src="https://img.shields.io/badge/React-19-DARKCOLOUR?logo=react&logoColor=61dafb" />
-  <img alt="TypeScript 7" src="https://img.shields.io/badge/TypeScript-7-DARKCOLOUR?logo=typescript&logoColor=3178c6" />
-  <img alt="Tailwind CSS 4" src="https://img.shields.io/badge/Tailwind_CSS-4-DARKCOLOUR?logo=tailwindcss&logoColor=38bdf8" />
-  <img alt="Node 24" src="https://img.shields.io/badge/Node-24-DARKCOLOUR?logo=nodedotjs&logoColor=5fa04e" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-DARKCOLOUR?logo=nextdotjs&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-DARKCOLOUR?logo=react&logoColor=61dafb" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-DARKCOLOUR?logo=typescript&logoColor=3178c6" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-DARKCOLOUR?logo=tailwindcss&logoColor=38bdf8" />
+</p>
+
+<p align="center">
+  <a href="https://ADDRESS"><img src="https://ADDRESS/opengraph-image" width="720" alt="WHAT THE PICTURE SHOWS" /></a>
 </p>
 
 ---
 
-WHAT IT IS AND HOW IT WORKS, FOR SOMEBODY WHO'S NEVER SEEN IT.
+WHAT IT IS, FOR SOMEBODY WHO'S NEVER SEEN IT, IN A SENTENCE OR TWO.
+
+- **EACH THING IT DOES.** WHAT THAT'S LIKE TO USE.
 
 WHAT IT KEEPS ABOUT PEOPLE, AND WHERE.
 
@@ -46,6 +51,10 @@ npm run e2e:shots   # screenshots of every page, into e2e/screenshots/
 | `lib/site.ts`, `lib/pages.ts`   | What it's called, and its pages                            |
 | `lib/queries.ts`, `lib/api.ts`  | Everything the site asks for or sends, through React Query |
 | `lib/motion.ts`                 | How things move, with Motion                               |
+
+## Deploying
+
+Vercel deploys `main`. WHICH ENVIRONMENT VARIABLES IT NEEDS, AND WHERE EACH ONE GOES. Visits are counted with Web Analytics, which uses no cookies.
 
 ## Credit
 

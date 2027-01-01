@@ -30,7 +30,7 @@ The name, the look and the jokes all get replaced. Step 5 checks none of them ar
 - **Finishing touches:** an icon in every size, a home screen app, a picture for shared links, a site map, error pages,
   visitor counts and security headers.
 - **`AGENTS.md`**, with the part every app shares, and the steps for a pull request.
-- **Dependabot**, once a month, in one pull request.
+- **Dependabot**, once a month, with the updates grouped together.
 
 ## Running it
 
