@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Every colour is a token, so light and dark are one design. The dark ones are written twice: for a phone that
+   asks for dark, and for somebody who's chosen it here. */
+:root {
+  color-scheme: light;
+  --bg: #ff9233;
+  --card: #fff3e3;
+  --text: #2a1108;
+  --muted: #54270f;
+  --soft: #ffb878;
+  --edge: #34170c;
+  --accent: #34170c;
+  --on-accent: #ffd23f;
+}
+
+:root:not([data-theme="light"]) {
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+    --bg: #1a0c06;
+    --card: #2b150c;
+    --text: #fff0e0;
+    --muted: #dcb698;
+    --soft: #45230f;
+    --edge: #7a3f1c;
+    --accent: #ff9233;
+    --on-accent: #2a1108;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1a0c06;
+  --card: #2b150c;
+  --text: #fff0e0;
+  --muted: #dcb698;
+  --soft: #45230f;
+  --edge: #7a3f1c;
+  --accent: #ff9233;
+  --on-accent: #2a1108;
+}
+
+/* `inline` because the values are custom properties; without it the tokens
+   would be resolved once and never follow the theme. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-soft: var(--soft);
+  --color-edge: var(--edge);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-display: var(--font-display-face);
+  --font-sans: var(--font-sans-face);
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: clip;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+  button {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  button:disabled {
+    cursor: default;
+  }
+}
+
+@layer components {
+  .display {
+    font-family: var(--font-display-face), system-ui, sans-serif;
+    font-weight: 400;
+    line-height: 1.05;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .flicker {
+    animation: flicker 1.7s ease-in-out infinite;
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+  }
+}
+@keyframes flicker {
+  0%,
+  100% {
+    transform: scale(1, 1) skewX(0deg);
+  }
+  20% {
+    transform: scale(0.95, 1.07) skewX(-3deg);
+  }
+  45% {
+    transform: scale(1.04, 0.95) skewX(2deg);
+  }
+  70% {
+    transform: scale(0.97, 1.05) skewX(3deg);
+  }
+}
