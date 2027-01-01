@@ -64,8 +64,11 @@ Nothing should come back. Then delete `.claude/skills/new-app/`, and run `npm ru
 ## 6. Put it live
 
 1. Vercel: a new project from the repository. `vercel.json` runs it in London, and it works out its own address.
-2. Turn on Web Analytics for it.
-3. Open the live address on a phone: the icon, both themes, and the picture a shared link gets.
+2. Read the build log. Vercel calls a deploy "ready" even if it built nothing, and the site's then a 404. A real one installs packages, lists the pages and takes half a minute or so. If it didn't, the project's Framework Preset isn't Next.js.
+3. Turn on Web Analytics for it.
+4. Open the live address on a phone: the icon, both themes, and the picture a shared link gets. Do this again after any change to `vercel.json`.
+
+The free plan allows 100 deploys a day across every app, and each push to a pull request is one. Past that, merges don't go live until it frees up.
 
 ## 7. What only the owner can do
 
